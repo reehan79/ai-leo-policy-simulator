@@ -1,0 +1,37 @@
+AI-LEO Policy Simulator — Public Demo Manifest (Phase C9.2)
+===========================================================
+
+Website pages
+-------------
+- index.html
+- tutorial.html
+- screenshots.html
+- downloads.html
+
+Download files
+--------------
+- AI_LEO_Simulator_Quickstart.txt
+- AI_LEO_Local_Run_Commands.txt
+- AI_LEO_Evidence_Pack_README.txt
+- AI_LEO_Public_Demo_Manifest.txt
+
+Screenshot placeholders (filenames)
+----------------------------------
+- homepage_ai_leo_policy.png
+- dashboard_overview.png
+- orbit_visualization.png
+- conjunction_candidates.png
+- policy_comparison.png
+- ai_triage.png
+- evidence_pack.png
+
+Not included
+------------
+- large CSV files
+- large JSON exports
+- private manuscript-pack folders
+- journal portal files
+- phone numbers
+- private editorial messages
+- live backend endpoint
+

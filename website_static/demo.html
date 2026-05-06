@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI-LEO Policy Simulator: Static Demo Preview</title>
+    <meta
+      name="description"
+      content="Static demo preview of the AI-LEO Policy Simulator using a pre-generated 1000-satellite research sample. Non-operational research prototype."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="index.html">AI-LEO <span>Policy</span> Simulator</a>
+        <nav class="nav-inline" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="tutorial.html">Tutorial</a>
+          <a href="demo.html" aria-current="page">Demo</a>
+          <a href="screenshots.html">Screenshots</a>
+          <a href="downloads.html">Downloads</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap article">
+      <div class="notice-critical" role="region" aria-label="Non-operational notice">
+        <strong>Non-operational</strong>
+        <p>
+          This static preview uses pre-generated research simulation outputs. It
+          is not operational SSA, not a collision-warning system, not a
+          maneuver-command tool, and not flight-safety decision support.
+        </p>
+      </div>
+
+      <header class="page-title">
+        <h1>Static Demo Preview</h1>
+        <p>
+          Explore a pre-generated 1000-satellite sample from the AI-LEO Policy
+          Simulator.
+        </p>
+      </header>
+
+      <section id="about-this-demo" aria-labelledby="about-heading">
+        <h2 id="about-heading">About this demo</h2>
+        <div class="card">
+          <p style="margin: 0; color: var(--text-muted)">
+            This demo is static and safe for public viewing. It loads small,
+            curated JSON files generated locally from the Phase C visual
+            analytics pipeline (1000-satellite scenario). It does not call any
+            backend, does not execute any simulator code, and does not display
+            operational alerts.
+          </p>
+          <p style="margin: 0.75rem 0 0; color: var(--text-muted)">
+            The full simulator can be run locally from the future public GitHub
+            repository. The live backend is intentionally deferred until
+            security review, rate limits, and job-queue controls are added.
+          </p>
+        </div>
+      </section>
+
+      <section id="scenario-summary" aria-labelledby="scenario-heading">
+        <h2 id="scenario-heading">Scenario summary</h2>
+        <div id="scenario-summary-mount" class="demo-grid demo-grid-cards">
+          <p class="demo-status demo-status-loading">Loading scenario summary...</p>
+        </div>
+      </section>
+
+      <section id="orbit-sample" aria-labelledby="orbit-heading">
+        <h2 id="orbit-heading">Orbit sample preview</h2>
+        <p style="color: var(--text-muted); margin: 0 0 0.75rem">
+          A 2D <code>x_km</code> vs <code>y_km</code> projection of SGP4-propagated
+          states from the 1000-satellite synthetic scenario. Coloring is by
+          operator. The dashed circle is an Earth-radius reference (research
+          visualization only).
+        </p>
+        <div id="orbit-sample-mount" class="orbit-canvas-wrap">
+          <p class="demo-status demo-status-loading">Loading orbit sample...</p>
+        </div>
+      </section>
+
+      <section id="conjunction-table" aria-labelledby="conjunction-heading">
+        <h2 id="conjunction-heading">Conjunction-screening candidate table</h2>
+        <p style="color: var(--text-muted); margin: 0 0 0.75rem">
+          Candidate close-approach pairs identified by geometric screening. These
+          are research-grade conjunction-screening candidates, not operational
+          collision warnings.
+        </p>
+        <div id="conjunction-table-mount" class="card">
+          <p class="demo-status demo-status-loading">Loading conjunction candidates...</p>
+        </div>
+      </section>
+
+      <section id="policy-comparison" aria-labelledby="policy-heading">
+        <h2 id="policy-heading">R0 / R1 / R2 policy comparison</h2>
+        <p style="color: var(--text-muted); margin: 0 0 0.75rem">
+          Per-regime aggregates from the simulated governance pipeline. Lower
+          unresolved-action rate and lower mean residual risk proxy are better;
+          coordination load proxy quantifies the modeled effort required.
+        </p>
+        <div id="policy-comparison-mount" class="card">
+          <p class="demo-status demo-status-loading">Loading policy summary...</p>
+        </div>
+      </section>
+
+      <section id="operator-burden" aria-labelledby="burden-heading">
+        <h2 id="burden-heading">Operator burden summary</h2>
+        <p style="color: var(--text-muted); margin: 0 0 0.75rem">
+          How simulated required-action burden is distributed across operators
+          for each governance regime. R2 trades a modest increase in coordination
+          load for a more even burden distribution.
+        </p>
+        <div id="operator-burden-mount" class="card">
+          <p class="demo-status demo-status-loading">Loading operator burden...</p>
+        </div>
+      </section>
+
+      <section id="ai-triage" aria-labelledby="triage-heading">
+        <h2 id="triage-heading">AI triage preview</h2>
+        <p style="color: var(--text-muted); margin: 0 0 0.75rem">
+          Top simulated unresolved-coordination events ranked by predicted
+          probability. This is bounded research-grade prioritization for analyst
+          review workflows. It is not a maneuver recommendation or an
+          operational alert.
+        </p>
+        <div id="ai-triage-mount" class="card">
+          <p class="demo-status demo-status-loading">Loading AI triage...</p>
+        </div>
+      </section>
+
+      <section id="citation-and-downloads" aria-labelledby="cite-heading">
+        <h2 id="cite-heading">Citation and downloads</h2>
+        <div class="citation-box">
+          <p style="margin: 0; color: var(--text-muted)">
+            For formal citation, use DOI-backed Zenodo/Figshare records once
+            released. GitHub improves discoverability, but DOI records are the
+            preferred citation route.
+          </p>
+          <ul>
+            <li>Software DOI: pending</li>
+            <li>Dataset / evidence-pack DOI: pending</li>
+            <li>Public GitHub repository: pending cleanup</li>
+            <li>Preprint: pending / under review</li>
+            <li>Journal article: under review</li>
+          </ul>
+          <div class="btn-row" style="margin-top: 0.75rem">
+            <a class="btn btn-secondary" href="downloads.html">Open downloads</a>
+            <a class="btn btn-secondary" href="assets/downloads/AI_LEO_Citation_Guide.txt">Citation guide</a>
+            <a class="btn btn-secondary" href="screenshots.html">Screenshots</a>
+            <a class="btn btn-ghost" href="index.html">Back to landing page</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          AI-LEO Policy Simulator Phase-C Prototype -- research-grade,
+          non-operational<br />
+          <a href="https://ai-leo-policy.cubestem.com/"
+            >https://ai-leo-policy.cubestem.com/</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="demo.js" defer></script>
+  </body>
+</html>

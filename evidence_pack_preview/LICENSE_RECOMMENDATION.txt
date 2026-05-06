@@ -1,0 +1,17 @@
+AI-LEO Policy Simulator — License recommendation (evidence pack)
+================================================================
+
+Software (repository code, scripts, simulator)
+----------------------------------------------
+Recommend **MIT License** for the public software repository after cleanup, unless your
+institution requires a different approved OSS license.
+
+Screenshots, documentation, sample outputs, and this evidence pack
+------------------------------------------------------------------
+Recommend **Creative Commons Attribution 4.0 International (CC BY 4.0)** for static
+figures, website copy, small curated tables, and evidence-pack documentation—consistent
+with reproducibility and thesis/archival reuse.
+
+Large generated raw CSV/JSON archives should be deposited under the dataset license
+chosen on Zenodo/Figshare (often CC BY 4.0 for documentation + explicit notes on
+synthetic vs operational provenance).

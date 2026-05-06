@@ -1,0 +1,14 @@
+sgp4
+fastapi
+httpx==0.27.2
+uvicorn[standard]
+pydantic
+pyyaml
+numpy
+pandas
+matplotlib
+pytest
+scikit-learn
+xgboost
+scipy
+networkx

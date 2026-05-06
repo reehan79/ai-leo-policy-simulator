@@ -1,0 +1,29 @@
+AI-LEO Policy Simulator — static site deployment notes (Phase C9.1)
+====================================================================
+Target host (future): https://ai-leo-policy.cubestem.com/
+
+Recommended first deployment
+----------------------------
+Static landing page only. Copy the contents of website_static/ to the web
+server document root. Do not expose the FastAPI backend publicly until a
+dedicated security and operations review (rate limits, auth, resource caps).
+
+Deployment options
+------------------
+1. Copy website_static/ to the web server root for ai-leo-policy.cubestem.com
+2. Use nginx (or similar) to serve the directory as static files only
+3. Do not expose the FastAPI backend publicly yet
+4. Link to GitHub and Zenodo only after public-release cleanup is complete
+5. Add screenshots after manual review (see screenshot_placeholders.txt)
+6. Replace DOI_PENDING / placeholder citation lines after Zenodo or archive mint
+
+Implementation note
+-------------------
+Keep the first public deployment static-only. Avoid publishing server configuration
+snippets on the public website; treat deployment details as internal operations
+work. The core requirement is simply “serve these files as static content only.”
+
+Content review
+--------------
+Verify non-operational language on every page before publishing. Do not publish
+private submission materials, phone numbers, or operational SSA claims.

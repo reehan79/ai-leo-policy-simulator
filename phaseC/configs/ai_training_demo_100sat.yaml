@@ -1,0 +1,108 @@
+scenario_name: ai_training_demo_100sat
+random_seed: 46
+
+population:
+  mode: synthetic
+  n_satellites: 100
+  n_operators: 4
+  operator_names: [OP_A, OP_B, OP_C, OP_D]
+  altitude_shells_km: [500, 550, 600, 650]
+  inclination_choices_deg: [53, 70, 87, 97.6]
+  eccentricity_range: [0.0001, 0.01]
+  size_proxy_range: [0.5, 2.0]
+  maneuverability_range: [0.2, 1.0]
+  compliance_range: [0.4, 0.95]
+  transparency_range: [0.3, 0.95]
+  fuel_budget_proxy_range: [0.2, 1.0]
+  mission_priority_range: [0.2, 1.0]
+
+propagation:
+  start_time_utc: "2026-05-02T00:00:00Z"
+  duration_hours: 6
+  step_seconds: 300
+
+screening:
+  method: auto
+  distance_threshold_km: 100.0
+  same_operator_events: false
+  min_relative_velocity_km_s: 0.0
+  risk_distance_scale_km: 100.0
+  max_events_per_step: 10000
+
+policy:
+  regimes: [R0, R1, R2]
+  action_threshold_risk_proxy: 0.20
+  high_risk_threshold_proxy: 0.50
+  base_action_success_probability: 0.75
+  coordination_success_bonus: 0.12
+  enforcement_success_bonus: 0.08
+  compliance_weight: 0.35
+  maneuverability_weight: 0.25
+  fuel_weight: 0.20
+  transparency_weight: 0.10
+  mission_priority_weight: 0.10
+  fairness_weight: 0.30
+  penalty_scale: 1.0
+  unresolved_risk_multiplier: 1.0
+  random_seed_offset: 1000
+
+ai_dataset:
+  target_column: unresolved_required_action
+  include_regimes: [R0, R1, R2]
+  include_event_geometry: true
+  include_policy_features: true
+  include_operator_attributes: true
+  include_burden_features: true
+  exclude_leakage_columns: true
+  add_split_group_columns: true
+  dataset_version: C4_v1
+  non_operational_notice: "This dataset is derived from research-grade SGP4-based screening candidates and policy-simulation outputs. It is intended for AI triage research only and is not operational SSA, collision prediction, or flight-safety decision support."
+
+ai_training:
+  target_column: unresolved_required_action
+  random_seed: 2026
+  test_size: 0.20
+  validation_size: 0.20
+  split_group_column: event_group_id
+  threshold_search:
+    enabled: true
+    metric: f1
+    min_threshold: 0.05
+    max_threshold: 0.95
+    step: 0.01
+  experiments:
+    - strict_pre_event
+    - policy_aware
+  models:
+    - DummyMostFrequent
+    - LogisticRegression
+    - RandomForestClassifier
+    - XGBClassifier
+    - MLPClassifier
+  primary_metric: f1
+  metrics:
+    - auroc
+    - auprc
+    - f1
+    - precision
+    - recall
+    - brier
+  prediction_sample_n: 5000
+  non_operational_notice: "These AI models are trained on simulated SGP4-derived policy events for research-grade triage only. They are not operational SSA, collision prediction, maneuver recommendation, or flight-safety decision support."
+
+output:
+  output_dir: phaseC/results
+  population_csv: ai_training_demo_100sat_population.csv
+  states_csv: ai_training_demo_100sat_states.csv
+  events_csv: ai_training_demo_100sat_conjunction_events.csv
+  decisions_csv: ai_training_demo_100sat_policy_decisions.csv
+  regime_summary_csv: ai_training_demo_100sat_policy_regime_summary.csv
+  operator_summary_csv: ai_training_demo_100sat_policy_operator_summary.csv
+  summary_json: ai_training_demo_100sat_policy_summary.json
+  ai_dataset_csv: ai_training_demo_100sat_ai_dataset.csv
+  ai_dataset_schema_md: ai_training_demo_100sat_ai_dataset_schema.md
+  ai_dataset_summary_json: ai_training_demo_100sat_ai_dataset_summary.json
+  ai_model_scores_csv: ai_training_demo_100sat_ai_model_scores.csv
+  ai_predictions_sample_csv: ai_training_demo_100sat_ai_predictions_sample.csv
+  ai_best_model_summary_md: ai_training_demo_100sat_ai_best_model_summary.md
+  ai_training_summary_json: ai_training_demo_100sat_ai_training_summary.json

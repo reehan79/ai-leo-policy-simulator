@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI-LEO Policy Simulator</title>
+    <meta
+      name="description"
+      content="Research-grade SGP4, policy simulation, and AI triage for multi-operator LEO governance analysis — non-operational prototype."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="index.html">AI-LEO <span>Policy</span> Simulator</a>
+        <nav class="nav-inline" aria-label="Primary">
+          <a href="tutorial.html">Tutorial</a>
+          <a href="demo.html">Demo</a>
+          <a href="screenshots.html">Screenshots</a>
+          <a href="downloads.html">Downloads</a>
+          <a href="#local-run">Local run</a>
+          <a href="#evidence-pack">Evidence pack</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="notice-critical" role="region" aria-label="Non-operational notice">
+        <strong>Non-operational</strong>
+        <p>
+          This tool is for research, policy analysis, and education only. It is not
+          operational SSA, a collision-warning system, a maneuver-command tool, or
+          flight-safety decision support.
+        </p>
+      </div>
+
+      <section class="hero">
+        <h1>AI-LEO Policy Simulator</h1>
+        <p class="subtitle">
+          A research-grade SGP4, policy-simulation, and AI-triage platform for
+          multi-operator LEO governance analysis.
+        </p>
+        <div class="btn-row" style="justify-content: center">
+          <a class="btn btn-primary" href="demo.html">View static demo</a>
+          <a class="btn btn-secondary" href="tutorial.html">Quick tutorial</a>
+          <a class="btn btn-secondary" href="downloads.html">Downloads</a>
+          <a class="btn btn-secondary" href="screenshots.html">Screenshots</a>
+          <a class="btn btn-secondary" href="#local-run">Run locally</a>
+          <a class="btn btn-ghost" href="#cite-and-reuse">Cite and reuse</a>
+        </div>
+      </section>
+
+      <section id="stm-problem" aria-labelledby="stm-heading">
+        <h2 id="stm-heading">Why multi-operator LEO governance matters</h2>
+        <div class="card">
+          <p style="margin: 0; color: var(--text-muted)">
+            Low Earth orbit is becoming increasingly crowded as large constellations and
+            multiple operators place more satellites into overlapping orbital environments.
+            The governance problem is not only technical screening; it is also coordination
+            burden, responsibility allocation, and fairness. When close-approach-like
+            situations occur, who should act, who carries the workload, and how should
+            responsibility be distributed across operators under uncertainty?
+          </p>
+        </div>
+      </section>
+
+      <section class="block-ten-sec" aria-labelledby="ten-sec-heading">
+        <h2 id="ten-sec-heading">Understand it in 10 seconds</h2>
+        <div class="steps-grid">
+          <div class="step-card"><p>Generate synthetic LEO satellites</p></div>
+          <div class="step-card"><p>Propagate orbits with SGP4</p></div>
+          <div class="step-card"><p>Screen close-approach candidates</p></div>
+          <div class="step-card"><p>Compare R0/R1/R2 governance regimes</p></div>
+          <div class="step-card">
+            <p>Rank unresolved coordination actions with bounded AI</p>
+          </div>
+        </div>
+        <p class="tagline">
+          The simulator turns orbital-growth scenarios into reproducible governance
+          evidence, not operational alerts.
+        </p>
+      </section>
+
+      <section id="start-here" aria-labelledby="start-here-heading">
+        <h2 id="start-here-heading">Start here</h2>
+        <div class="start-here-grid">
+          <div class="card">
+            <h3>1) Understand the 5-step workflow</h3>
+            <p>Read the 10-second overview and the research workflow diagram.</p>
+          </div>
+          <div class="card">
+            <h3>2) Compare R0/R1/R2</h3>
+            <p>See the “Governance regimes compared” section below.</p>
+          </div>
+          <div class="card">
+            <h3>3) Open the demo preview</h3>
+            <p>Curated 1000-satellite static preview (orbits, candidates, R0/R1/R2, AI triage).</p>
+            <p style="margin-top: 0.75rem"><a class="btn btn-secondary" href="demo.html">Open demo preview</a></p>
+          </div>
+          <div class="card">
+            <h3>4) Download quickstart</h3>
+            <p>Grab copy-paste local-run commands and public-facing notes.</p>
+            <p style="margin-top: 0.75rem"><a class="btn btn-secondary" href="downloads.html">Open downloads</a></p>
+          </div>
+          <div class="card">
+            <h3>5) Cite DOI when released</h3>
+            <p>Prefer DOI-backed software and dataset records for citation.</p>
+            <p style="margin-top: 0.75rem"><a class="btn btn-secondary" href="#cite-and-reuse">See citation plan</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="actual-simulator-preview" aria-labelledby="preview-heading">
+        <h2 id="preview-heading">Actual simulator preview</h2>
+        <div class="card">
+          <p style="margin: 0; color: var(--text-muted)">
+            A public static demo preview is available using curated 1000-satellite outputs. It shows orbit samples, conjunction-screening candidates, R0/R1/R2 policy comparison, operator burden, and AI triage without exposing the live backend.
+          </p>
+          <div class="btn-row" style="margin-top: 1rem">
+            <a class="btn btn-primary" href="demo.html">Open static demo preview</a>
+            <a class="btn btn-secondary" href="tutorial.html">Read tutorial</a>
+            <a class="btn btn-ghost" href="screenshots.html">View screenshots</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="screenshot-collage-preview" aria-labelledby="collage-preview-heading">
+        <h2 id="collage-preview-heading">Screenshots</h2>
+        <div class="card collage-preview-card">
+          <p style="margin: 0 0 1rem; color: var(--text-muted)">
+            Overview of the Phase-C workflow: landing page, orbit visualization,
+            conjunction-screening candidates, R0/R1/R2 comparison, bounded AI triage, and
+            evidence/reproducibility.
+          </p>
+          <div class="collage-hero collage-hero--compact">
+            <a href="screenshots.html">
+              <img
+                src="assets/screenshots/ai_leo_screenshot_collage.png"
+                alt="Overview collage of the AI-LEO Policy Simulator workflow."
+                class="collage-hero-img"
+              />
+            </a>
+          </div>
+          <div class="btn-row" style="margin-top: 1rem">
+            <a class="btn btn-primary" href="screenshots.html">View screenshots</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="paper-links" aria-labelledby="paper-links-heading">
+        <h2 id="paper-links-heading">Paper and preprint</h2>
+        <div class="card">
+          <ul style="margin: 0; padding-left: 1.25rem; color: var(--text-muted)">
+            <li>
+              SSRN / preprint:
+              <a href="https://ssrn.com/abstract=6679959">https://ssrn.com/abstract=6679959</a>
+            </li>
+            <li style="margin-top: 0.5rem">
+              Paper DOI:
+              <a href="https://doi.org/10.2139/ssrn.6679959">https://doi.org/10.2139/ssrn.6679959</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="governance-regimes" aria-labelledby="governance-heading">
+        <h2 id="governance-heading">Governance regimes compared</h2>
+        <div class="card">
+          <p style="margin: 0; color: var(--text-muted)">
+            These regimes are simplified policy abstractions for research comparison, not real legal rules or operational maneuver procedures.
+          </p>
+          <div style="margin-top: 1rem">
+            <p style="margin: 0.75rem 0 0; color: var(--text-primary)">
+              <strong>R0 — Uncoordinated baseline</strong><br />
+              Each operator acts independently. The simulator uses this as a baseline to estimate what unresolved coordination risk looks like when there is no shared coordination rule.
+            </p>
+            <p style="margin: 0.75rem 0 0; color: var(--text-primary)">
+              <strong>R1 — Soft / capability-based coordination</strong><br />
+              Responsibility is assigned mainly to the operator or satellite with stronger action capability. This represents a cooperative coordination regime without explicit fairness enforcement.
+            </p>
+            <p style="margin: 0.75rem 0 0; color: var(--text-primary)">
+              <strong>R2 — Fairness-aware allocation</strong><br />
+              Responsibility considers both action capability and accumulated operator burden. This regime tests whether governance can reduce unfair concentration of responsibility while still managing residual risk.
+            </p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 1rem">
+          <div class="table-wrap" role="region" aria-label="Regime summary table" tabindex="0">
+            <table class="mini-table">
+              <thead>
+                <tr>
+                  <th>Regime</th>
+                  <th>Meaning</th>
+                  <th>Main question</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>R0</strong></td>
+                  <td>Uncoordinated baseline</td>
+                  <td>What happens without shared coordination?</td>
+                </tr>
+                <tr>
+                  <td><strong>R1</strong></td>
+                  <td>Soft / capability-based coordination</td>
+                  <td>Does assigning the most capable actor reduce unresolved actions?</td>
+                </tr>
+                <tr>
+                  <td><strong>R2</strong></td>
+                  <td>Fairness-aware allocation</td>
+                  <td>Can burden be distributed more fairly without increasing residual risk too much?</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="capabilities">
+        <h2>Key capabilities</h2>
+        <div class="grid-capabilities">
+          <div class="card">
+            <h3>Synthetic LEO population generation</h3>
+            <p>Configurable synthetic populations for scenario studies.</p>
+          </div>
+          <div class="card">
+            <h3>SGP4 propagation</h3>
+            <p>Standardized orbit propagation for research time series.</p>
+          </div>
+          <div class="card">
+            <h3>Conjunction-candidate screening</h3>
+            <p>Geometric close-approach screening with transparent proxies.</p>
+          </div>
+          <div class="card">
+            <h3>Governance regime comparison</h3>
+            <p>Compare R0, R1, and R2 proxy regimes on the same candidates.</p>
+          </div>
+          <div class="card">
+            <h3>AI dataset export</h3>
+            <p>Structured exports for reproducible learning experiments.</p>
+          </div>
+          <div class="card">
+            <h3>Bounded AI triage</h3>
+            <p>Prioritization support for analyst review workflows only.</p>
+          </div>
+          <div class="card">
+            <h3>FastAPI backend</h3>
+            <p>Local read-first API for dashboard consumption.</p>
+          </div>
+          <div class="card">
+            <h3>Next.js dashboard</h3>
+            <p>Local visualization of orbits, policy metrics, and evidence.</p>
+          </div>
+          <div class="card">
+            <h3>Reproducible evidence pack</h3>
+            <p>Figures, JSON manifests, and documented regeneration commands.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="simulator-availability">
+        <h2>How the simulator will be available</h2>
+        <div class="card">
+          <ol style="margin: 0; padding-left: 1.25rem; color: var(--text-muted)">
+            <li>
+              <strong>Public static website</strong><br />
+              Explains the workflow, shows screenshots, and provides quickstart files.
+            </li>
+            <li style="margin-top: 0.75rem">
+              <strong>Static demo dashboard</strong><br />
+              A future public demo can show pre-generated simulator outputs without exposing the backend.
+            </li>
+            <li style="margin-top: 0.75rem">
+              <strong>Local research simulator</strong><br />
+              Researchers can run the full backend and dashboard locally from the public repository after cleanup.
+            </li>
+          </ol>
+          <p style="margin: 1rem 0 0; color: var(--text-muted)">
+            The live public backend is intentionally deferred until security review, rate limits, and job-queue controls are added.
+          </p>
+        </div>
+      </section>
+
+      <section id="local-run">
+        <h2>How to use the simulator locally</h2>
+        <div class="card">
+          <ol style="margin: 0 0 1rem; padding-left: 1.25rem; color: var(--text-muted)">
+            <li>Start backend</li>
+            <li>Start dashboard</li>
+            <li>Click &ldquo;Run 100-sat demo&rdquo;</li>
+            <li>
+              Explore Orbits, Conjunctions, Policy, AI Triage, and Evidence pages
+            </li>
+          </ol>
+          <p style="margin: 0 0 0.5rem; color: var(--text-muted); font-size: 0.9rem">
+            From the repository root (terminal 1):
+          </p>
+          <pre class="code-block"><code>python -m uvicorn phaseC.backend.main:app --host 127.0.0.1 --port 8000</code></pre>
+          <p style="margin: 1rem 0 0.5rem; color: var(--text-muted); font-size: 0.9rem">
+            Terminal 2:
+          </p>
+          <pre class="code-block"><code>cd phaseC/frontend
+npm install
+npm run dev</code></pre>
+          <p style="margin: 1rem 0 0; color: var(--text-muted)">
+            Open: <a href="http://localhost:3000">http://localhost:3000</a>
+          </p>
+        </div>
+      </section>
+
+      <section id="workflow">
+        <h2>Research workflow</h2>
+        <div class="flow-diagram" aria-hidden="true">
+          Population<span class="arrow">→</span>SGP4<span class="arrow">→</span>Screening<span class="arrow">→</span>Policy<span class="arrow">→</span>AI<span class="arrow">→</span>Dashboard<span class="arrow">→</span>Evidence Pack
+        </div>
+      </section>
+
+      <section id="pages">
+        <h2>Dashboard pages</h2>
+        <ul class="pages-list">
+          <li><strong>Dashboard</strong> — <code>/</code></li>
+          <li><strong>Orbits</strong> — <code>/orbits</code></li>
+          <li><strong>Conjunctions</strong> — <code>/conjunctions</code></li>
+          <li><strong>Policy</strong> — <code>/policy</code></li>
+          <li><strong>AI Triage</strong> — <code>/ai-triage</code></li>
+          <li><strong>Evidence</strong> — <code>/evidence</code></li>
+        </ul>
+      </section>
+
+      <section id="evidence-pack">
+        <h2>Evidence pack</h2>
+        <div class="card">
+          <p style="margin: 0; color: var(--text-muted)">
+            The Phase-C prototype produces a reproducible evidence trail: dashboard
+            exports, figure manifests, and command-line regeneration steps documented
+            in the repository&rsquo;s Phase C materials. When the repository is
+            cleaned for public release, curated archives may be linked with DOIs
+            (see citation section). This static page does not host downloadable
+            bundles; it describes the workflow only.
+          </p>
+        </div>
+      </section>
+
+      <section id="cite-and-reuse">
+        <h2>Cite and reuse</h2>
+        <div class="card">
+          <p style="margin: 0; color: var(--text-muted)">
+            For formal citation, cite the SSRN paper now. After public release, cite the
+            Zenodo software DOI and the Zenodo/Figshare evidence-pack DOI. Website pages
+            improve visibility; DOI-backed archives remain the durable citation targets.
+          </p>
+        </div>
+        <div class="citation-status-card card" style="margin-top: 1rem">
+          <h3 class="citation-status-title">Current citation status</h3>
+          <ul class="citation-status-list">
+            <li>
+              Paper DOI:
+              <a href="https://doi.org/10.2139/ssrn.6679959">10.2139/ssrn.6679959</a>
+            </li>
+            <li>Software DOI: pending Zenodo software release</li>
+            <li>Evidence-pack DOI: pending Zenodo/Figshare evidence release</li>
+            <li>GitHub public repo: pending cleanup</li>
+            <li>ASR article: under review</li>
+          </ul>
+          <p style="margin: 0.85rem 0 0; color: var(--text-muted); font-size: 0.92rem">
+            SSRN page:
+            <a href="https://ssrn.com/abstract=6679959">https://ssrn.com/abstract=6679959</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          AI-LEO Policy Simulator Phase-C Prototype<br />
+          Research-grade, non-operational tool<br />
+          Website:
+          <a href="https://ai-leo-policy.cubestem.com/"
+            >https://ai-leo-policy.cubestem.com/</a
+          >
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

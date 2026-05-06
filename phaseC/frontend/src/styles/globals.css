@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #0b1220;
+  color: #e2e8f0;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.25);
+}
+
+@layer components {
+  .panel {
+    @apply rounded-xl border border-space-border bg-space-800/70 backdrop-blur-sm;
+  }
+
+  .panel-tight {
+    @apply rounded-lg border border-space-border bg-space-800/60;
+  }
+
+  .metric-label {
+    @apply text-xs uppercase tracking-wider text-slate-400;
+  }
+
+  .metric-value {
+    @apply text-2xl font-semibold text-slate-100;
+  }
+
+  .table-row-hover {
+    @apply transition-colors hover:bg-space-700/40;
+  }
+}

@@ -1,0 +1,37 @@
+scenario_name: conjunction_demo_100sat
+random_seed: 44
+
+population:
+  mode: synthetic
+  n_satellites: 100
+  n_operators: 4
+  operator_names: [OP_A, OP_B, OP_C, OP_D]
+  altitude_shells_km: [500, 550, 600, 650]
+  inclination_choices_deg: [53, 70, 87, 97.6]
+  eccentricity_range: [0.0001, 0.01]
+  size_proxy_range: [0.5, 2.0]
+  maneuverability_range: [0.2, 1.0]
+  compliance_range: [0.4, 0.95]
+  transparency_range: [0.3, 0.95]
+  fuel_budget_proxy_range: [0.2, 1.0]
+  mission_priority_range: [0.2, 1.0]
+
+propagation:
+  start_time_utc: "2026-05-02T00:00:00Z"
+  duration_hours: 6
+  step_seconds: 300
+
+screening:
+  method: auto
+  distance_threshold_km: 100.0
+  same_operator_events: false
+  min_relative_velocity_km_s: 0.0
+  risk_distance_scale_km: 100.0
+  max_events_per_step: 10000
+
+output:
+  output_dir: phaseC/results
+  population_csv: conjunction_demo_100sat_population.csv
+  states_csv: conjunction_demo_100sat_states.csv
+  events_csv: conjunction_demo_100sat_conjunction_events.csv
+  summary_json: conjunction_demo_100sat_conjunction_summary.json

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI-LEO Policy Simulator: Downloads</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="index.html">AI-LEO <span>Policy</span> Simulator</a>
+        <nav class="nav-inline" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="tutorial.html">Tutorial</a>
+          <a href="demo.html">Demo</a>
+          <a href="screenshots.html">Screenshots</a>
+          <a href="downloads.html" aria-current="page">Downloads</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap article">
+      <div class="notice-critical" role="region" aria-label="Non-operational notice">
+        <strong>Non-operational</strong>
+        <p>
+          This tool is for research, policy analysis, and education only. It is not
+          operational SSA, a collision-warning system, a maneuver-command tool, or
+          flight-safety decision support.
+        </p>
+      </div>
+
+      <header class="page-title">
+        <h1>Downloads</h1>
+        <p>Small, plain-text files and image assets for safe public sharing (no large raw datasets bundled).</p>
+      </header>
+
+      <section id="quickstart">
+        <h2>Developer quick start (portable)</h2>
+        <div class="card">
+          <ol style="margin: 0; padding-left: 1.25rem; color: var(--text-muted)">
+            <li>Clone the public repository: <code>git clone &lt;PUBLIC_REPOSITORY_URL&gt;</code></li>
+            <li>Start the backend locally: <code>python -m uvicorn phaseC.backend.main:app --host 127.0.0.1 --port 8000</code></li>
+            <li>Start the dashboard locally: <code>cd phaseC/frontend &amp;&amp; npm install &amp;&amp; npm run dev</code></li>
+            <li>Open <a href="http://localhost:3000">http://localhost:3000</a> and click <strong>Run 100-sat demo</strong></li>
+          </ol>
+          <p style="margin: 1rem 0 0; color: var(--text-muted)">
+            The public website is a static explainer. The full simulator runs locally until public-backend security is completed.
+          </p>
+        </div>
+      </section>
+
+      <section id="download-list">
+        <h2>Files and assets</h2>
+        <div class="card">
+          <ul class="downloads-list">
+            <li>
+              <a href="assets/screenshots/ai_leo_screenshot_collage.png">ai_leo_screenshot_collage.png</a>
+              <span class="downloads-meta">Overview collage (~2000 px wide).</span>
+            </li>
+            <li>
+              <a href="assets/screenshots/ai_leo_screenshot_collage_large.png">ai_leo_screenshot_collage_large.png</a>
+              <span class="downloads-meta">High-resolution collage for README / LinkedIn / evidence pack.</span>
+            </li>
+            <li>
+              <a href="assets/downloads/AI_LEO_Citation_Guide.txt">AI_LEO_Citation_Guide.txt</a>
+              <span class="downloads-meta">Paper, software, and evidence-pack citation guidance.</span>
+            </li>
+            <li>
+              <a href="assets/downloads/AI_LEO_Evidence_Pack_README.txt">AI_LEO_Evidence_Pack_README.txt</a>
+              <span class="downloads-meta">Evidence-pack scope and hosting notes.</span>
+            </li>
+            <li>
+              <a href="https://ssrn.com/abstract=6679959">SSRN abstract page</a>
+              <span class="downloads-meta">https://ssrn.com/abstract=6679959</span>
+            </li>
+            <li>
+              <a href="https://doi.org/10.2139/ssrn.6679959">Paper DOI (SSRN)</a>
+              <span class="downloads-meta">https://doi.org/10.2139/ssrn.6679959</span>
+            </li>
+            <li>
+              <a href="assets/downloads/AI_LEO_Simulator_Quickstart.txt">AI_LEO_Simulator_Quickstart.txt</a>
+              <span class="downloads-meta">Copy-paste local run steps (portable).</span>
+            </li>
+            <li>
+              <a href="assets/downloads/AI_LEO_Local_Run_Commands.txt">AI_LEO_Local_Run_Commands.txt</a>
+              <span class="downloads-meta">Local-run command list (portable).</span>
+            </li>
+            <li>
+              <a href="assets/downloads/AI_LEO_Public_Demo_Manifest.txt">AI_LEO_Public_Demo_Manifest.txt</a>
+              <span class="downloads-meta">Public demo scope notes (static-first).</span>
+            </li>
+            <li>
+              <a href="assets/downloads/README_DOWNLOADS.txt">README_DOWNLOADS.txt</a>
+              <span class="downloads-meta">Rules for keeping downloads safe and small.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="cite-and-reuse">
+        <h2>Current citation status</h2>
+        <div class="citation-status-card card">
+          <ul class="citation-status-list">
+            <li>Paper DOI: 10.2139/ssrn.6679959</li>
+            <li>Software DOI: pending Zenodo software release</li>
+            <li>Evidence-pack DOI: pending Zenodo/Figshare evidence release</li>
+            <li>GitHub public repo: pending cleanup</li>
+            <li>ASR article: under review</li>
+          </ul>
+          <p style="margin: 1rem 0 0; color: var(--text-muted); font-size: 0.92rem">
+            For formal citation, cite the SSRN paper now. After Zenodo/Figshare release,
+            cite the software DOI and evidence-pack DOI as listed in
+            <a href="assets/downloads/AI_LEO_Citation_Guide.txt">AI_LEO_Citation_Guide.txt</a>.
+          </p>
+        </div>
+      </section>
+
+      <p style="margin: 2rem 0 1rem">
+        <a class="btn btn-primary" href="index.html">Back to landing page</a>
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          AI-LEO Policy Simulator Phase-C Prototype — research-grade, non-operational<br />
+          <a href="https://ai-leo-policy.cubestem.com/">https://ai-leo-policy.cubestem.com/</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

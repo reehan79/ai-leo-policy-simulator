@@ -1,0 +1,28 @@
+scenario_name: sgp4_demo_1000sat
+random_seed: 43
+
+population:
+  mode: synthetic
+  n_satellites: 1000
+  n_operators: 6
+  operator_names: [OP_A, OP_B, OP_C, OP_D, OP_E, OP_F]
+  altitude_shells_km: [500, 550, 600, 650, 700]
+  inclination_choices_deg: [53, 70, 87, 97.6]
+  eccentricity_range: [0.0001, 0.01]
+  size_proxy_range: [0.0, 1.0]
+  maneuverability_range: [0.0, 1.0]
+  compliance_range: [0.0, 1.0]
+  transparency_range: [0.0, 1.0]
+  fuel_budget_proxy_range: [0.0, 1.0]
+  mission_priority_range: [0.0, 1.0]
+
+propagation:
+  start_time_utc: "2026-01-01T00:00:00Z"
+  duration_hours: 6
+  step_seconds: 300
+
+output:
+  output_dir: phaseC/results
+  states_csv: sgp4_demo_1000sat_states.csv
+  population_csv: sgp4_demo_1000sat_population.csv
+  summary_json: sgp4_demo_1000sat_summary.json

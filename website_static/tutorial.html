@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI-LEO Policy Simulator: Quick Tutorial</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="index.html">AI-LEO <span>Policy</span> Simulator</a>
+        <nav class="nav-inline" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="tutorial.html" aria-current="page">Tutorial</a>
+          <a href="demo.html">Demo</a>
+          <a href="screenshots.html">Screenshots</a>
+          <a href="downloads.html">Downloads</a>
+          <a href="#troubleshooting">Troubleshooting</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap article">
+      <div class="notice-critical" role="region" aria-label="Non-operational notice">
+        <strong>Non-operational</strong>
+        <p>
+          This tool is for research, policy analysis, and education only. It is not
+          operational SSA, a collision-warning system, a maneuver-command tool, or
+          flight-safety decision support.
+        </p>
+      </div>
+
+      <header class="page-title">
+        <h1>AI-LEO Policy Simulator: Quick Tutorial</h1>
+        <p>Local dashboard walkthrough for the Phase-C prototype.</p>
+      </header>
+
+      <section id="what">
+        <h2>1. What the simulator does</h2>
+        <p style="color: var(--text-muted); margin: 0">
+          It builds synthetic low-Earth-orbit populations and propagates them with
+          SGP4. It screens geometric close-approach candidates, applies three
+          proxy governance regimes (R0, R1, R2), and supports bounded AI triage for
+          analyst prioritization. A local Next.js dashboard reads exported results
+          from a local FastAPI service. Outputs are for research evidence and
+          education, not flight operations.
+        </p>
+      </section>
+
+      <section id="tracks">
+        <h2>2. Choose a track</h2>
+        <div class="card">
+          <h3 style="margin: 0 0 0.5rem; color: var(--accent-cyan)">Track 1 — Understand without installing</h3>
+          <ul style="margin: 0; padding-left: 1.25rem; color: var(--text-muted)">
+            <li>Read the 10-second workflow on the landing page.</li>
+            <li>Compare R0/R1/R2 governance regimes (short summary below; full text on the landing page).</li>
+            <li>View screenshots (reviewed local-run images).</li>
+            <li>Download quickstart notes and public-facing manifests.</li>
+            <li>Review evidence-pack notes and the planned DOI citation route.</li>
+          </ul>
+        </div>
+        <div class="card" style="margin-top: 1rem">
+          <h3 style="margin: 0 0 0.5rem; color: var(--accent-cyan)">Track 2 — Run locally as a developer</h3>
+          <p style="margin: 0; color: var(--text-muted)">
+            The public website is a static explainer. The full simulator (FastAPI backend + dashboard) runs locally until public-backend security is completed.
+          </p>
+        </div>
+      </section>
+
+      <section id="static-vs-local">
+        <h2>3. Static demo vs local simulator</h2>
+        <div class="card">
+          <h3 style="margin: 0 0 0.5rem; color: var(--accent-cyan)">Static demo</h3>
+          <ul style="margin: 0; padding-left: 1.25rem; color: var(--text-muted)">
+            <li>Runs entirely in the browser.</li>
+            <li>Uses pre-generated 1000-satellite sample data.</li>
+            <li>Safe for the public website.</li>
+            <li>Good for quick understanding and screenshots.</li>
+          </ul>
+          <p style="margin: 0.85rem 0 0">
+            <a class="btn btn-secondary" href="demo.html">Open static demo preview</a>
+          </p>
+        </div>
+        <div class="card" style="margin-top: 1rem">
+          <h3 style="margin: 0 0 0.5rem; color: var(--accent-cyan)">Local simulator</h3>
+          <ul style="margin: 0; padding-left: 1.25rem; color: var(--text-muted)">
+            <li>Runs the Python backend and Next.js dashboard.</li>
+            <li>Can regenerate scenarios.</li>
+            <li>Useful for researchers and thesis work.</li>
+            <li>Available after public repo cleanup.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="r0r1r2">
+        <h2>4. R0 / R1 / R2 in one minute</h2>
+        <div class="card">
+          <p style="margin: 0; color: var(--text-muted)">
+            These regimes are simplified policy abstractions for research comparison, not real legal rules or operational maneuver procedures.
+          </p>
+          <ul style="margin: 0.75rem 0 0; padding-left: 1.25rem; color: var(--text-muted)">
+            <li><strong>R0</strong> — uncoordinated baseline (no shared coordination rule).</li>
+            <li><strong>R1</strong> — soft coordination (assign responsibility mainly to the more capable actor).</li>
+            <li><strong>R2</strong> — fairness-aware enforcement (consider capability and accumulated burden).</li>
+          </ul>
+          <p style="margin: 0.75rem 0 0; color: var(--text-muted)">
+            Full definitions and the mini-table are on the landing page under “Governance regimes compared.”
+          </p>
+          <p style="margin: 0.85rem 0 0">
+            <a class="btn btn-secondary" href="index.html#governance-regimes">Open the full R0/R1/R2 section</a>
+          </p>
+        </div>
+      </section>
+
+      <section id="two-min">
+        <h2>5. Two-minute local run (developer track)</h2>
+        <p style="color: var(--text-muted); margin: 0 0 0.75rem">
+          Developer quick start:
+        </p>
+        <ol style="margin: 0 0 1rem; padding-left: 1.25rem; color: var(--text-muted)">
+          <li>Clone the public repository.</li>
+          <li>Install Python and Node dependencies.</li>
+          <li>Start the local backend.</li>
+          <li>Start the dashboard.</li>
+          <li>Open the dashboard and run the 100-satellite demo.</li>
+        </ol>
+        <p style="color: var(--text-muted)">Terminal 1:</p>
+        <pre class="code-block"><code>git clone &lt;PUBLIC_REPOSITORY_URL&gt;
+cd ai-leo-policy-simulator
+python -m uvicorn phaseC.backend.main:app --host 127.0.0.1 --port 8000</code></pre>
+        <p style="color: var(--text-muted); margin-top: 1rem">Terminal 2:</p>
+        <pre class="code-block"><code>cd ai-leo-policy-simulator/phaseC/frontend
+npm install
+npm run dev</code></pre>
+        <p style="color: var(--text-muted); margin-top: 1rem">
+          Open: <a href="http://localhost:3000">http://localhost:3000</a>
+        </p>
+      </section>
+
+      <section id="one-click">
+        <h2>6. One-click workflow inside the dashboard</h2>
+        <ol>
+          <li>Select scenario <code>visual_analytics_demo_100sat</code> (default).</li>
+          <li>Click <strong>Run 100-sat demo</strong>.</li>
+          <li>Wait for dashboard outputs to refresh.</li>
+          <li>Open <code>/orbits</code>, <code>/policy</code>, <code>/ai-triage</code>, and <code>/evidence</code> from the sidebar.</li>
+        </ol>
+      </section>
+
+      <section id="pages-meaning">
+        <h2>7. What each page means</h2>
+        <div class="card">
+          <p><strong>Dashboard:</strong> summary metrics and the run button.</p>
+        </div>
+        <div class="card">
+          <p><strong>Orbits:</strong> SGP4-propagated sample visualization.</p>
+        </div>
+        <div class="card">
+          <p>
+            <strong>Conjunctions:</strong> research-grade close-approach screening
+            candidates (geometric screening, not operational alerts).
+          </p>
+        </div>
+        <div class="card">
+          <p>
+            <strong>Policy:</strong> R0 / R1 / R2 proxy governance comparison on
+            the same candidate set.
+          </p>
+        </div>
+        <div class="card">
+          <p>
+            <strong>AI Triage:</strong> simulated unresolved-action prioritization for
+            analyst review workflows.
+          </p>
+        </div>
+        <div class="card">
+          <p>
+            <strong>Evidence:</strong> figures, JSON exports, and reproducibility
+            pointers documented in the repository.
+          </p>
+        </div>
+      </section>
+
+      <section id="what-not">
+        <h2>8. What not to do</h2>
+        <ul>
+          <li>Do not interpret outputs as operational conjunction alerts.</li>
+          <li>Do not use for flight operations or real-time safety decisions.</li>
+          <li>Do not expose the FastAPI backend publicly without a security review.</li>
+          <li>Do not treat AI output as maneuver or command advice.</li>
+        </ul>
+      </section>
+
+      <section id="troubleshooting">
+        <h2>9. Troubleshooting</h2>
+        <ul>
+          <li>
+            <strong>Backend offline:</strong> start
+            <code>python -m uvicorn phaseC.backend.main:app --host 127.0.0.1 --port 8000</code>
+            from the repo root.
+          </li>
+          <li>
+            <strong>No data:</strong> run the visual analytics pipeline or use
+            <strong>Run 100-sat demo</strong> so exports exist for the scenario.
+          </li>
+          <li>
+            <strong>Frontend build issue:</strong> run
+            <code>npm install</code> then <code>npm run build</code> in
+            <code>phaseC/frontend</code>.
+          </li>
+          <li>
+            <strong>Python dependency issue:</strong>
+            <code>pip install -r requirements.txt</code> from the repo root.
+          </li>
+        </ul>
+      </section>
+
+      <p style="margin: 2rem 0 1rem">
+        <a class="btn btn-primary" href="index.html">Back to landing page</a>
+        <a class="btn btn-secondary" href="demo.html" style="margin-left: 0.5rem">Demo Preview</a>
+        <a class="btn btn-secondary" href="downloads.html" style="margin-left: 0.5rem">Downloads</a>
+        <a class="btn btn-secondary" href="screenshots.html" style="margin-left: 0.5rem">Screenshots</a>
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          AI-LEO Policy Simulator Phase-C Prototype — research-grade, non-operational<br />
+          <a href="https://ai-leo-policy.cubestem.com/"
+            >https://ai-leo-policy.cubestem.com/</a
+          >
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

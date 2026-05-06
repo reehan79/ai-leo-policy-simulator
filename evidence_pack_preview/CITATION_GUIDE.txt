@@ -1,0 +1,24 @@
+AI-LEO Policy Simulator Citation Guide
+
+1. Paper / preprint citation
+
+Mahmood, R., and Zulfiqar, M. AI-Assisted Policy Simulation for Multi-Operator LEO Governance: Reproducible Evidence Packs and Learning-Based Risk Triage. SSRN, 2026. https://doi.org/10.2139/ssrn.6679959
+
+SSRN page:
+https://ssrn.com/abstract=6679959
+
+2. Software citation
+
+Zulfiqar, M., Hasnain, D., and Mahmood, R. AI-LEO Policy Simulator: SGP4-Based Policy Simulation and AI Triage for Multi-Operator LEO Governance. Software release. DOI pending.
+
+3. Evidence-pack citation
+
+Zulfiqar, M., Hasnain, D., and Mahmood, R. AI-LEO Policy Simulator Evidence Pack: Screenshots, Sample Outputs, and Reproducibility Materials. Dataset/evidence release. DOI pending.
+
+Recommended route:
+- Cite the SSRN paper now.
+- Cite the software DOI after Zenodo software release.
+- Cite the evidence-pack DOI after Zenodo/Figshare release.
+
+Non-operational notice:
+This simulator is for research, policy analysis, and education only. It is not operational SSA, not a collision-warning system, not a maneuver-command tool, and not flight-safety decision support.

@@ -1,0 +1,2007 @@
+{
+  "records": [
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.9205910563468933,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00026-SAT_00321-SAT_00798-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00026-SAT_00321-SAT_00798-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.9151474237442017,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00011-SAT_00296-SAT_00666-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00011-SAT_00296-SAT_00666-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.9026803970336914,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00041-SAT_00271-SAT_00562-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00041-SAT_00271-SAT_00562-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.901116132736206,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00067-SAT_00484-SAT_00933-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00067-SAT_00484-SAT_00933-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.8991516828536987,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00016-SAT_00638-SAT_00696-e00007",
+      "event_id": "visual_analytics_demo_1000sat-step00016-SAT_00638-SAT_00696-e00007"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.886845052242279,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00002-SAT_00553-SAT_00693-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00002-SAT_00553-SAT_00693-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.8840922117233276,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00017-SAT_00258-SAT_00434-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00017-SAT_00258-SAT_00434-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.8811900019645691,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00070-SAT_00200-SAT_00358-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00070-SAT_00200-SAT_00358-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.871553361415863,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00026-SAT_00170-SAT_00405-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00026-SAT_00170-SAT_00405-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.8676220178604126,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00010-SAT_00356-SAT_00595-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00010-SAT_00356-SAT_00595-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.8300793766975403,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00013-SAT_00300-SAT_00441-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00013-SAT_00300-SAT_00441-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.8275507688522339,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00013-SAT_00300-SAT_00441-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00013-SAT_00300-SAT_00441-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.8177379965782166,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00065-SAT_00001-SAT_00782-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00065-SAT_00001-SAT_00782-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.8076565265655518,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00037-SAT_00484-SAT_00753-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00037-SAT_00484-SAT_00753-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.7867558002471924,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00041-SAT_00822-SAT_00940-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00041-SAT_00822-SAT_00940-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.7824657559394836,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00067-SAT_00484-SAT_00933-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00067-SAT_00484-SAT_00933-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.7708085775375366,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00045-SAT_00099-SAT_00720-e00007",
+      "event_id": "visual_analytics_demo_1000sat-step00045-SAT_00099-SAT_00720-e00007"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.7637460231781006,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00026-SAT_00170-SAT_00405-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00026-SAT_00170-SAT_00405-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.7401805520057678,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00012-SAT_00183-SAT_00698-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00012-SAT_00183-SAT_00698-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.7207750678062439,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00026-SAT_00321-SAT_00798-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00026-SAT_00321-SAT_00798-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.7149102091789246,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00064-SAT_00604-SAT_00707-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00064-SAT_00604-SAT_00707-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.7063016295433044,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00028-SAT_00099-SAT_00982-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00028-SAT_00099-SAT_00982-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.7052559852600098,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00000-SAT_00178-SAT_00990-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00000-SAT_00178-SAT_00990-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.7037597298622131,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00056-SAT_00054-SAT_00213-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00056-SAT_00054-SAT_00213-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.6964258551597595,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00018-SAT_00254-SAT_00384-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00018-SAT_00254-SAT_00384-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6926319599151611,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00008-SAT_00043-SAT_00614-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00008-SAT_00043-SAT_00614-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.6909137964248657,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00049-SAT_00515-SAT_00890-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00049-SAT_00515-SAT_00890-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6902351975440979,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00016-SAT_00638-SAT_00696-e00007",
+      "event_id": "visual_analytics_demo_1000sat-step00016-SAT_00638-SAT_00696-e00007"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6867732405662537,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00048-SAT_00207-SAT_00791-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00048-SAT_00207-SAT_00791-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6835731863975525,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00026-SAT_00321-SAT_00798-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00026-SAT_00321-SAT_00798-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6802993416786194,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00017-SAT_00258-SAT_00434-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00017-SAT_00258-SAT_00434-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.676167905330658,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00068-SAT_00102-SAT_00813-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00068-SAT_00102-SAT_00813-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6743748188018799,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00002-SAT_00553-SAT_00693-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00002-SAT_00553-SAT_00693-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6670165061950684,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00010-SAT_00114-SAT_00199-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00010-SAT_00114-SAT_00199-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6547430157661438,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00026-SAT_00170-SAT_00405-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00026-SAT_00170-SAT_00405-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6502264738082886,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00041-SAT_00822-SAT_00940-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00041-SAT_00822-SAT_00940-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6448557376861572,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00049-SAT_00251-SAT_00412-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00049-SAT_00251-SAT_00412-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6394246220588684,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00019-SAT_00970-SAT_00990-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00019-SAT_00970-SAT_00990-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.6247820258140564,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00049-SAT_00251-SAT_00412-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00049-SAT_00251-SAT_00412-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6191813945770264,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00010-SAT_00337-SAT_00711-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00010-SAT_00337-SAT_00711-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.6009443998336792,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00049-SAT_00515-SAT_00890-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00049-SAT_00515-SAT_00890-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.5996581315994263,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00010-SAT_00114-SAT_00199-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00010-SAT_00114-SAT_00199-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.5947352647781372,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00047-SAT_00381-SAT_00582-e00006",
+      "event_id": "visual_analytics_demo_1000sat-step00047-SAT_00381-SAT_00582-e00006"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.5887103080749512,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00011-SAT_00296-SAT_00666-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00011-SAT_00296-SAT_00666-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.5836988091468811,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00065-SAT_00001-SAT_00782-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00065-SAT_00001-SAT_00782-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.5783405900001526,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00059-SAT_00127-SAT_00659-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00059-SAT_00127-SAT_00659-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.5761769413948059,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00064-SAT_00604-SAT_00707-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00064-SAT_00604-SAT_00707-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.5742325782775879,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00041-SAT_00271-SAT_00562-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00041-SAT_00271-SAT_00562-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.5639890432357788,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00070-SAT_00200-SAT_00358-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00070-SAT_00200-SAT_00358-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.5600667595863342,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00037-SAT_00484-SAT_00753-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00037-SAT_00484-SAT_00753-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.5513401031494141,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00052-SAT_00629-SAT_00865-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00052-SAT_00629-SAT_00865-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.5480252504348755,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00011-SAT_00296-SAT_00666-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00011-SAT_00296-SAT_00666-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.5358660817146301,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00043-SAT_00253-SAT_00608-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00043-SAT_00253-SAT_00608-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.5351189374923706,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00041-SAT_00271-SAT_00562-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00041-SAT_00271-SAT_00562-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.5239734053611755,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00036-SAT_00399-SAT_00599-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00036-SAT_00399-SAT_00599-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.5228648781776428,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00002-SAT_00553-SAT_00693-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00002-SAT_00553-SAT_00693-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.5200392007827759,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00070-SAT_00200-SAT_00358-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00070-SAT_00200-SAT_00358-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.5101359486579895,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00010-SAT_00114-SAT_00199-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00010-SAT_00114-SAT_00199-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.5073038339614868,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00005-SAT_00128-SAT_00855-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00005-SAT_00128-SAT_00855-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.4997437596321106,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00010-SAT_00356-SAT_00595-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00010-SAT_00356-SAT_00595-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.48701515793800354,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00016-SAT_00638-SAT_00696-e00007",
+      "event_id": "visual_analytics_demo_1000sat-step00016-SAT_00638-SAT_00696-e00007"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.4825436770915985,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00012-SAT_00183-SAT_00698-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00012-SAT_00183-SAT_00698-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.4816620945930481,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00015-SAT_00118-SAT_00481-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00015-SAT_00118-SAT_00481-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.4660833775997162,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00044-SAT_00362-SAT_00930-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00044-SAT_00362-SAT_00930-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.4655211865901947,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00065-SAT_00196-SAT_00289-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00065-SAT_00196-SAT_00289-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.464584082365036,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00065-SAT_00560-SAT_00883-e00009",
+      "event_id": "visual_analytics_demo_1000sat-step00065-SAT_00560-SAT_00883-e00009"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.463022381067276,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00012-SAT_00183-SAT_00698-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00012-SAT_00183-SAT_00698-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.4570324718952179,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00013-SAT_00289-SAT_00809-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00013-SAT_00289-SAT_00809-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.4476509988307953,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00004-SAT_00134-SAT_00429-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00004-SAT_00134-SAT_00429-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.4457762539386749,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00049-SAT_00515-SAT_00890-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00049-SAT_00515-SAT_00890-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.4352606534957886,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00049-SAT_00134-SAT_00754-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00049-SAT_00134-SAT_00754-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.4296754002571106,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00042-SAT_00545-SAT_00896-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00042-SAT_00545-SAT_00896-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.4203304648399353,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00054-SAT_00939-SAT_00941-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00054-SAT_00939-SAT_00941-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.4191901981830597,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00030-SAT_00786-SAT_00981-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00030-SAT_00786-SAT_00981-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.41366371512413025,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00045-SAT_00099-SAT_00720-e00007",
+      "event_id": "visual_analytics_demo_1000sat-step00045-SAT_00099-SAT_00720-e00007"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.4101006090641022,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00014-SAT_00063-SAT_00883-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00014-SAT_00063-SAT_00883-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.40844279527664185,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00010-SAT_00337-SAT_00711-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00010-SAT_00337-SAT_00711-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.4083661139011383,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00014-SAT_00081-SAT_00722-e00007",
+      "event_id": "visual_analytics_demo_1000sat-step00014-SAT_00081-SAT_00722-e00007"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.3931727111339569,
+      "y_pred": 1,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00059-SAT_00384-SAT_00577-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00059-SAT_00384-SAT_00577-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.363751083612442,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00036-SAT_00497-SAT_00918-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00036-SAT_00497-SAT_00918-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.357766717672348,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00069-SAT_00071-SAT_00368-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00069-SAT_00071-SAT_00368-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.35560280084609985,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00049-SAT_00251-SAT_00412-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00049-SAT_00251-SAT_00412-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.354769766330719,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00047-SAT_00381-SAT_00582-e00006",
+      "event_id": "visual_analytics_demo_1000sat-step00047-SAT_00381-SAT_00582-e00006"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.3491566777229309,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00028-SAT_00099-SAT_00982-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00028-SAT_00099-SAT_00982-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.34859204292297363,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00067-SAT_00197-SAT_00393-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00067-SAT_00197-SAT_00393-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.3464374244213104,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00066-SAT_00923-SAT_00994-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00066-SAT_00923-SAT_00994-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.34549480676651,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00000-SAT_00178-SAT_00990-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00000-SAT_00178-SAT_00990-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.34177201986312866,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00048-SAT_00207-SAT_00791-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00048-SAT_00207-SAT_00791-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.3402828872203827,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00056-SAT_00939-SAT_00941-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00056-SAT_00939-SAT_00941-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.3301391899585724,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00013-SAT_00467-SAT_00819-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00013-SAT_00467-SAT_00819-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.3231915235519409,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00036-SAT_00497-SAT_00918-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00036-SAT_00497-SAT_00918-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.32313013076782227,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00010-SAT_00563-SAT_00690-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00010-SAT_00563-SAT_00690-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.30909377336502075,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00010-SAT_00563-SAT_00690-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00010-SAT_00563-SAT_00690-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.30902817845344543,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00018-SAT_00254-SAT_00384-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00018-SAT_00254-SAT_00384-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.30742359161376953,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00004-SAT_00134-SAT_00429-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00004-SAT_00134-SAT_00429-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.302311509847641,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00069-SAT_00071-SAT_00368-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00069-SAT_00071-SAT_00368-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.30147314071655273,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00037-SAT_00750-SAT_00947-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00037-SAT_00750-SAT_00947-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.2978869676589966,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00056-SAT_00054-SAT_00213-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00056-SAT_00054-SAT_00213-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.29357871413230896,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00059-SAT_00127-SAT_00659-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00059-SAT_00127-SAT_00659-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.2923365831375122,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00015-SAT_00118-SAT_00481-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00015-SAT_00118-SAT_00481-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.29192689061164856,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00030-SAT_00786-SAT_00981-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00030-SAT_00786-SAT_00981-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.2910323441028595,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00016-SAT_00939-SAT_00941-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00016-SAT_00939-SAT_00941-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.2903454899787903,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00004-SAT_00134-SAT_00429-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00004-SAT_00134-SAT_00429-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.2892254889011383,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00065-SAT_00196-SAT_00289-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00065-SAT_00196-SAT_00289-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.28694188594818115,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00005-SAT_00128-SAT_00855-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00005-SAT_00128-SAT_00855-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.28403592109680176,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00010-SAT_00337-SAT_00711-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00010-SAT_00337-SAT_00711-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.2783167362213135,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00014-SAT_00081-SAT_00722-e00007",
+      "event_id": "visual_analytics_demo_1000sat-step00014-SAT_00081-SAT_00722-e00007"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.27793994545936584,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00036-SAT_00815-SAT_00933-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00036-SAT_00815-SAT_00933-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.2761635482311249,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00008-SAT_00043-SAT_00614-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00008-SAT_00043-SAT_00614-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.2718523144721985,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00065-SAT_00196-SAT_00289-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00065-SAT_00196-SAT_00289-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.27156490087509155,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00016-SAT_00357-SAT_00432-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00016-SAT_00357-SAT_00432-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.27016741037368774,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00018-SAT_00365-SAT_00903-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00018-SAT_00365-SAT_00903-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.26504042744636536,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00016-SAT_00285-SAT_00692-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00016-SAT_00285-SAT_00692-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.26447033882141113,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00069-SAT_00071-SAT_00368-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00069-SAT_00071-SAT_00368-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.2601976990699768,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00035-SAT_00939-SAT_00941-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00035-SAT_00939-SAT_00941-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.2527014911174774,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00042-SAT_00545-SAT_00896-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00042-SAT_00545-SAT_00896-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.25018832087516785,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00067-SAT_00484-SAT_00933-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00067-SAT_00484-SAT_00933-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.24954262375831604,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00069-SAT_00383-SAT_00764-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00069-SAT_00383-SAT_00764-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.2446807622909546,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00068-SAT_00102-SAT_00813-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00068-SAT_00102-SAT_00813-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.24393606185913086,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00013-SAT_00032-SAT_00526-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00013-SAT_00032-SAT_00526-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.2382640391588211,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00066-SAT_00923-SAT_00994-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00066-SAT_00923-SAT_00994-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.2349506914615631,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00043-SAT_00253-SAT_00608-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00043-SAT_00253-SAT_00608-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.23039765655994415,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00042-SAT_00545-SAT_00896-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00042-SAT_00545-SAT_00896-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.2290685623884201,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00048-SAT_00476-SAT_00940-e00007",
+      "event_id": "visual_analytics_demo_1000sat-step00048-SAT_00476-SAT_00940-e00007"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.22544193267822266,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00013-SAT_00300-SAT_00441-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00013-SAT_00300-SAT_00441-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.218063086271286,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00036-SAT_00399-SAT_00599-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00036-SAT_00399-SAT_00599-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.21772630512714386,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00036-SAT_00815-SAT_00933-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00036-SAT_00815-SAT_00933-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.21544092893600464,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00000-SAT_00066-SAT_00189-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00000-SAT_00066-SAT_00189-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.21543380618095398,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00010-SAT_00356-SAT_00595-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00010-SAT_00356-SAT_00595-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.214494526386261,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00065-SAT_00424-SAT_00558-e00006",
+      "event_id": "visual_analytics_demo_1000sat-step00065-SAT_00424-SAT_00558-e00006"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.2105778157711029,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00015-SAT_00118-SAT_00481-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00015-SAT_00118-SAT_00481-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.20481711626052856,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00013-SAT_00467-SAT_00819-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00013-SAT_00467-SAT_00819-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.20380498468875885,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00052-SAT_00629-SAT_00865-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00052-SAT_00629-SAT_00865-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.19528807699680328,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00069-SAT_00383-SAT_00764-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00069-SAT_00383-SAT_00764-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.193024680018425,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00043-SAT_00253-SAT_00608-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00043-SAT_00253-SAT_00608-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.19217780232429504,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00043-SAT_00497-SAT_00714-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00043-SAT_00497-SAT_00714-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.189442977309227,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00036-SAT_00399-SAT_00599-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00036-SAT_00399-SAT_00599-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.18590033054351807,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00017-SAT_00258-SAT_00434-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00017-SAT_00258-SAT_00434-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.18187826871871948,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00067-SAT_00197-SAT_00393-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00067-SAT_00197-SAT_00393-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.17154206335544586,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00049-SAT_00134-SAT_00754-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00049-SAT_00134-SAT_00754-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.1606651395559311,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00017-SAT_00692-SAT_00738-e00006",
+      "event_id": "visual_analytics_demo_1000sat-step00017-SAT_00692-SAT_00738-e00006"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.1590062975883484,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00044-SAT_00362-SAT_00930-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00044-SAT_00362-SAT_00930-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.15724629163742065,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00016-SAT_00057-SAT_00406-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00016-SAT_00057-SAT_00406-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.15530657768249512,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00041-SAT_00766-SAT_00894-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00041-SAT_00766-SAT_00894-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.15262824296951294,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00043-SAT_00497-SAT_00714-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00043-SAT_00497-SAT_00714-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.14155089855194092,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00016-SAT_00285-SAT_00692-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00016-SAT_00285-SAT_00692-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.1409130096435547,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00044-SAT_00362-SAT_00930-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00044-SAT_00362-SAT_00930-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.14063066244125366,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00016-SAT_00357-SAT_00432-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00016-SAT_00357-SAT_00432-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.13412310183048248,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00027-SAT_00403-SAT_00910-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00027-SAT_00403-SAT_00910-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.13399727642536163,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00065-SAT_00001-SAT_00782-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00065-SAT_00001-SAT_00782-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.13280655443668365,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00018-SAT_00365-SAT_00903-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00018-SAT_00365-SAT_00903-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.1322377324104309,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00016-SAT_00357-SAT_00432-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00016-SAT_00357-SAT_00432-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.12982657551765442,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00054-SAT_00939-SAT_00941-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00054-SAT_00939-SAT_00941-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.12688733637332916,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00041-SAT_00822-SAT_00940-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00041-SAT_00822-SAT_00940-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.12631142139434814,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00048-SAT_00476-SAT_00940-e00007",
+      "event_id": "visual_analytics_demo_1000sat-step00048-SAT_00476-SAT_00940-e00007"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.12411150336265564,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00037-SAT_00484-SAT_00753-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00037-SAT_00484-SAT_00753-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.12158956378698349,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00041-SAT_00766-SAT_00894-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00041-SAT_00766-SAT_00894-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.1148466020822525,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00059-SAT_00384-SAT_00577-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00059-SAT_00384-SAT_00577-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.11314797401428223,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00013-SAT_00032-SAT_00526-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00013-SAT_00032-SAT_00526-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.1085028275847435,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00014-SAT_00063-SAT_00883-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00014-SAT_00063-SAT_00883-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.10809963941574097,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00017-SAT_00692-SAT_00738-e00006",
+      "event_id": "visual_analytics_demo_1000sat-step00017-SAT_00692-SAT_00738-e00006"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.10326138883829117,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00022-SAT_00659-SAT_00674-e00010",
+      "event_id": "visual_analytics_demo_1000sat-step00022-SAT_00659-SAT_00674-e00010"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.09942898899316788,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00065-SAT_00560-SAT_00883-e00009",
+      "event_id": "visual_analytics_demo_1000sat-step00065-SAT_00560-SAT_00883-e00009"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.09939870983362198,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00064-SAT_00604-SAT_00707-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00064-SAT_00604-SAT_00707-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.09836269915103912,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00056-SAT_00939-SAT_00941-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00056-SAT_00939-SAT_00941-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.09274622052907944,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00013-SAT_00289-SAT_00809-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00013-SAT_00289-SAT_00809-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.09097574651241302,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00045-SAT_00120-SAT_00361-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00045-SAT_00120-SAT_00361-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.08770711719989777,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00045-SAT_00120-SAT_00361-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00045-SAT_00120-SAT_00361-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.08763844519853592,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00022-SAT_00659-SAT_00674-e00010",
+      "event_id": "visual_analytics_demo_1000sat-step00022-SAT_00659-SAT_00674-e00010"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.08668801933526993,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00054-SAT_00246-SAT_00349-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00054-SAT_00246-SAT_00349-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.08157727122306824,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00000-SAT_00066-SAT_00189-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00000-SAT_00066-SAT_00189-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.08005309849977493,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00013-SAT_00032-SAT_00526-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00013-SAT_00032-SAT_00526-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.07945713400840759,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00016-SAT_00057-SAT_00406-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00016-SAT_00057-SAT_00406-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.07780090719461441,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00014-SAT_00063-SAT_00883-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00014-SAT_00063-SAT_00883-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.07730235904455185,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00045-SAT_00099-SAT_00720-e00007",
+      "event_id": "visual_analytics_demo_1000sat-step00045-SAT_00099-SAT_00720-e00007"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.07449527829885483,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00000-SAT_00066-SAT_00189-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00000-SAT_00066-SAT_00189-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.0739554837346077,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00019-SAT_00970-SAT_00990-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00019-SAT_00970-SAT_00990-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.07354160398244858,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00045-SAT_00120-SAT_00361-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00045-SAT_00120-SAT_00361-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.06372241675853729,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00065-SAT_00424-SAT_00558-e00006",
+      "event_id": "visual_analytics_demo_1000sat-step00065-SAT_00424-SAT_00558-e00006"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.062246017158031464,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00059-SAT_00384-SAT_00577-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00059-SAT_00384-SAT_00577-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.058818843215703964,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00065-SAT_00560-SAT_00883-e00009",
+      "event_id": "visual_analytics_demo_1000sat-step00065-SAT_00560-SAT_00883-e00009"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 1,
+      "y_proba": 0.057708192616701126,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00027-SAT_00403-SAT_00910-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00027-SAT_00403-SAT_00910-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.057352375239133835,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00016-SAT_00939-SAT_00941-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00016-SAT_00939-SAT_00941-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.05677715688943863,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00018-SAT_00365-SAT_00903-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00018-SAT_00365-SAT_00903-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.0554194338619709,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00060-SAT_00493-SAT_00874-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00060-SAT_00493-SAT_00874-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.05434583127498627,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00059-SAT_00127-SAT_00659-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00059-SAT_00127-SAT_00659-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.05119509622454643,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00047-SAT_00381-SAT_00582-e00006",
+      "event_id": "visual_analytics_demo_1000sat-step00047-SAT_00381-SAT_00582-e00006"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.05117400735616684,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00030-SAT_00786-SAT_00981-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00030-SAT_00786-SAT_00981-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.048602402210235596,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00000-SAT_00178-SAT_00990-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00000-SAT_00178-SAT_00990-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.047531139105558395,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00037-SAT_00750-SAT_00947-e00001",
+      "event_id": "visual_analytics_demo_1000sat-step00037-SAT_00750-SAT_00947-e00001"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.04727238416671753,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00035-SAT_00939-SAT_00941-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00035-SAT_00939-SAT_00941-e00000"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.04719025641679764,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00018-SAT_00254-SAT_00384-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00018-SAT_00254-SAT_00384-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.04717722162604332,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00049-SAT_00134-SAT_00754-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00049-SAT_00134-SAT_00754-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.046998873353004456,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00066-SAT_00923-SAT_00994-e00004",
+      "event_id": "visual_analytics_demo_1000sat-step00066-SAT_00923-SAT_00994-e00004"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.045361146330833435,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00010-SAT_00563-SAT_00690-e00005",
+      "event_id": "visual_analytics_demo_1000sat-step00010-SAT_00563-SAT_00690-e00005"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.04423660412430763,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00013-SAT_00467-SAT_00819-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00013-SAT_00467-SAT_00819-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.04335453361272812,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00008-SAT_00043-SAT_00614-e00002",
+      "event_id": "visual_analytics_demo_1000sat-step00008-SAT_00043-SAT_00614-e00002"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.04169610142707825,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R1|visual_analytics_demo_1000sat-step00060-SAT_00493-SAT_00874-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00060-SAT_00493-SAT_00874-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.041261810809373856,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R2|visual_analytics_demo_1000sat-step00060-SAT_00493-SAT_00874-e00003",
+      "event_id": "visual_analytics_demo_1000sat-step00060-SAT_00493-SAT_00874-e00003"
+    },
+    {
+      "experiment": "policy_aware",
+      "model": "XGBClassifier",
+      "y_true": 0,
+      "y_proba": 0.040885478258132935,
+      "y_pred": 0,
+      "threshold": 0.39000000000000007,
+      "row_id": "visual_analytics_demo_1000sat|R0|visual_analytics_demo_1000sat-step00053-SAT_00328-SAT_00812-e00000",
+      "event_id": "visual_analytics_demo_1000sat-step00053-SAT_00328-SAT_00812-e00000"
+    }
+  ],
+  "record_count": 200,
+  "public_demo_notice": "Curated public subsample for the static AI-LEO Policy Simulator demo preview. Not operational SSA, not a collision-warning system, not a maneuver-command tool, and not flight-safety decision support.",
+  "non_operational_notice": "Visual analytics are generated from research-grade SGP4-based simulation outputs for policy analysis and education only. They are not operational SSA displays, collision warnings, or flight-safety recommendations."
+}

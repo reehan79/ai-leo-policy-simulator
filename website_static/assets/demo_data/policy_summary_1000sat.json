@@ -1,0 +1,60 @@
+{
+  "records": [
+    {
+      "scenario_name": "visual_analytics_demo_1000sat",
+      "regime": "R0",
+      "n_events": 832,
+      "n_required_actions": 347,
+      "n_completed_actions": 256,
+      "n_unresolved_actions": 91,
+      "unresolved_action_rate": 0.2622478386167147,
+      "mean_risk_proxy": 0.20084994575614376,
+      "mean_residual_risk_proxy": 0.12227388333309294,
+      "total_residual_risk_proxy": 101.73187093313332,
+      "mean_mitigation_effectiveness": 0.2197435961642664,
+      "total_coordination_load_proxy": 173.5,
+      "mean_coordination_load_proxy": 0.20853365384615385,
+      "total_penalty": 0.0,
+      "burden_share_top1": 0.2219020172910663,
+      "burden_mismatch_index": 0.07011333407226782
+    },
+    {
+      "scenario_name": "visual_analytics_demo_1000sat",
+      "regime": "R1",
+      "n_events": 832,
+      "n_required_actions": 347,
+      "n_completed_actions": 290,
+      "n_unresolved_actions": 57,
+      "unresolved_action_rate": 0.1642651296829971,
+      "mean_risk_proxy": 0.20084994575614376,
+      "mean_residual_risk_proxy": 0.09803542372208557,
+      "total_residual_risk_proxy": 81.56547253677519,
+      "mean_mitigation_effectiveness": 0.29002509070549404,
+      "total_coordination_load_proxy": 347.0,
+      "mean_coordination_load_proxy": 0.4170673076923077,
+      "total_penalty": 0.0,
+      "burden_share_top1": 0.2219020172910663,
+      "burden_mismatch_index": 0.07011333407226782
+    },
+    {
+      "scenario_name": "visual_analytics_demo_1000sat",
+      "regime": "R2",
+      "n_events": 832,
+      "n_required_actions": 347,
+      "n_completed_actions": 320,
+      "n_unresolved_actions": 27,
+      "unresolved_action_rate": 0.07780979827089338,
+      "mean_risk_proxy": 0.20084994575614376,
+      "mean_residual_risk_proxy": 0.07734583621222033,
+      "total_residual_risk_proxy": 64.3517357285673,
+      "mean_mitigation_effectiveness": 0.350681033031784,
+      "total_coordination_load_proxy": 520.5,
+      "mean_coordination_load_proxy": 0.6256009615384616,
+      "total_penalty": 11.103915500316532,
+      "burden_share_top1": 0.2132564841498559,
+      "burden_mismatch_index": 0.04417673464863668
+    }
+  ],
+  "public_demo_notice": "Curated public subsample for the static AI-LEO Policy Simulator demo preview. Not operational SSA, not a collision-warning system, not a maneuver-command tool, and not flight-safety decision support.",
+  "non_operational_notice": "Visual analytics are generated from research-grade SGP4-based simulation outputs for policy analysis and education only. They are not operational SSA displays, collision warnings, or flight-safety recommendations."
+}

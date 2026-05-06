@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file and cite the related SSRN paper."
+title: "AI-LEO Policy Simulator: SGP4-Based Policy Simulation and AI Triage for Multi-Operator LEO Governance"
+version: 1.0.0
+type: software
+license: MIT
+url: "https://ai-leo-policy.cubestem.com/"
+repository-code: "https://github.com/reehan79/ai-leo-policy-simulator"
+date-released: 2026-05-06
+authors:
+  - family-names: Zulfiqar
+    given-names: Maheen
+  - family-names: Hasnain
+    given-names: Daniyal
+  - family-names: Mahmood
+    given-names: Rehan
+identifiers:
+  - type: doi
+    value: DOI_PENDING
+    description: "Software DOI to be minted via Zenodo when the public release is archived."
+keywords:
+  - "space traffic management"
+  - "low Earth orbit"
+  - "SGP4"
+  - "policy simulation"
+  - "machine learning"
+  - "AI triage"
+  - "space governance"
+  - "CubeSat"
+  - "reproducible research"
+abstract: >-
+  Research-grade, non-operational policy simulation software for synthetic
+  multi-operator low Earth orbit scenarios. Combines synthetic LEO population
+  generation, SGP4 propagation, conjunction-screening candidate export,
+  R0/R1/R2 governance regime comparison, AI-ready dataset export, bounded AI
+  triage models, a read-only FastAPI backend, a Next.js dashboard, and static
+  public website assets. Intended for research, policy analysis, and education
+  only; not operational SSA or flight-safety decision support.
+preferred-citation:
+  type: article
+  title: "AI-Assisted Policy Simulation for Multi-Operator LEO Governance: Reproducible Evidence Packs and Learning-Based Risk Triage"
+  authors:
+    - family-names: Mahmood
+      given-names: Rehan
+    - family-names: Zulfiqar
+      given-names: Maheen
+  doi: 10.2139/ssrn.6679959
+  url: "https://ssrn.com/abstract=6679959"
+  year: 2026

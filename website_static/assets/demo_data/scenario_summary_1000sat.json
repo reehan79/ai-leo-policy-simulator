@@ -1,0 +1,30 @@
+{
+  "scenario_name": "visual_analytics_demo_1000sat",
+  "n_satellites": 1000,
+  "n_candidate_events": 832,
+  "n_policy_decisions": 2496,
+  "n_ai_dataset_rows": 2496,
+  "target_positive_rate": 0.07011217948717949,
+  "regimes": [
+    "R0",
+    "R1",
+    "R2"
+  ],
+  "models": [
+    "DummyMostFrequent",
+    "LogisticRegression",
+    "RandomForestClassifier",
+    "XGBClassifier",
+    "MLPClassifier"
+  ],
+  "best_strict_model": {
+    "experiment": "strict_pre_event",
+    "model": "XGBClassifier"
+  },
+  "best_overall_model": {
+    "experiment": "policy_aware",
+    "model": "XGBClassifier"
+  },
+  "non_operational_notice": "Visual analytics are generated from research-grade SGP4-based simulation outputs for policy analysis and education only. They are not operational SSA displays, collision warnings, or flight-safety recommendations.",
+  "public_demo_notice": "Curated public subsample for the static AI-LEO Policy Simulator demo preview. Not operational SSA, not a collision-warning system, not a maneuver-command tool, and not flight-safety decision support."
+}

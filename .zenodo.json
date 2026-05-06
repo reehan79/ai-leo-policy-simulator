@@ -1,0 +1,39 @@
+{
+  "title": "AI-LEO Policy Simulator: SGP4-Based Policy Simulation and AI Triage for Multi-Operator LEO Governance",
+  "upload_type": "software",
+  "description": "A research-grade, non-operational simulator for multi-operator LEO governance analysis. The tool combines synthetic LEO population generation, SGP4 propagation, conjunction-screening candidate export, R0/R1/R2 governance-regime comparison, bounded AI triage, a FastAPI backend, a Next.js dashboard, and reproducible evidence-pack workflows. It is intended for research, policy analysis, and education only, not operational SSA, collision warning, maneuver command, or flight-safety decision support.",
+  "creators": [
+    { "name": "Zulfiqar, Maheen" },
+    { "name": "Hasnain, Daniyal" },
+    { "name": "Mahmood, Rehan" }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "space traffic management",
+    "LEO",
+    "SGP4",
+    "policy simulation",
+    "machine learning",
+    "AI triage",
+    "space governance",
+    "CubeSat",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.2139/ssrn.6679959",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/reehan79/ai-leo-policy-simulator",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "communities": [],
+  "version": "1.0.0",
+  "language": "eng",
+  "notes": "Non-operational disclaimer: research-grade policy simulation and education only; not operational SSA, collision warning, maneuver command, or flight-safety recommendation."
+}

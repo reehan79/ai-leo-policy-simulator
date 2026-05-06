@@ -1,0 +1,37 @@
+AI-LEO Policy Simulator — evidence_pack MANIFEST (Phase C9.4)
+=============================================================
+Relative root: phaseC/public_release/evidence_pack/
+
+Root text files
+---------------
+README_EVIDENCE_PACK.txt     — Scope, SSRN link, non-operational disclaimer, exclusions, folder map.
+CITATION_GUIDE.txt           — Paper / software / evidence-pack citation strings (SSRN + pending DOIs).
+MANIFEST.txt                 — This file listing.
+LICENSE_RECOMMENDATION.txt   — MIT (software) + CC BY 4.0 (figures/docs) guidance.
+
+screenshots/
+------------
+homepage_ai_leo_policy.png              — Landing-style overview / workflow framing.
+orbit_visualization_1000sat_1.png     — 1000-sat orbit projection (sample panel).
+orbit_visualization_1000sat_2.png     — Alternate orbit projection panel (extra evidence).
+orbit_visualization_1000sat_3.png     — Alternate orbit projection panel (extra evidence).
+orbit_visualization_1000sat_3D.png    — Pseudo-3D orbit visualization panel.
+conjunction_candidates_1000sat.png    — Conjunction-screening candidate table (research-grade).
+policy_comparison_1000sat.png         — R0/R1/R2 policy comparison view.
+ai_triage_1000sat.png                 — Bounded AI triage preview.
+evidence_pack.png                     — Evidence / reproducibility page capture.
+ai_leo_screenshot_collage.png         — Six-panel workflow collage (web scale).
+ai_leo_screenshot_collage_large.png   — High-resolution collage for README/outreach.
+
+website_assets/
+----------------
+ai_leo_screenshot_collage.png         — Copy of web-scale collage for archival bundles.
+ai_leo_screenshot_collage_large.png   — Copy of high-resolution collage for archival bundles.
+
+sample_outputs/
+----------------
+README_SAMPLE_OUTPUTS.txt             — Policy: curated exports only; large raw data via Zenodo/Figshare.
+
+reproducibility/
+-----------------
+README_REPRODUCIBILITY.txt            — Commands to regenerate visual analytics demo configs.

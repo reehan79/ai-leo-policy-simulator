@@ -1,0 +1,29 @@
+Required screenshots for the public landing site (capture after manual UI review; do not commit large binaries until reviewed).
+
+1) Homepage hero
+   Suggested filename: homepage_ai_leo_policy.png
+   Caption suggestion: Landing hero with non-operational notice and five-step overview.
+
+2) Dashboard overview
+   Suggested filename: dashboard_overview.png
+   Caption suggestion: Summary metrics and scenario run controls on the local dashboard.
+
+3) Orbit visualization
+   Suggested filename: orbit_visualization.png
+   Caption suggestion: SGP4-propagated sample view in the Orbits page.
+
+4) Conjunction candidate table
+   Suggested filename: conjunction_candidates.png
+   Caption suggestion: Research-grade close-approach screening candidates table.
+
+5) Policy comparison
+   Suggested filename: policy_comparison.png
+   Caption suggestion: R0/R1/R2 proxy governance metrics on the Policy page.
+
+6) AI triage
+   Suggested filename: ai_triage.png
+   Caption suggestion: Bounded analyst prioritization view on the AI Triage page.
+
+7) Evidence page
+   Suggested filename: evidence_pack.png
+   Caption suggestion: Evidence page with figure manifest and reproducibility pointers.

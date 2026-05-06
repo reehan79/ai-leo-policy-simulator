@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local outputs
+outputs/
+
+# Phase C generated results (keep README + schema docs)
+phaseC/results/*.csv
+phaseC/results/*.json
+!phaseC/results/README.md
+phaseC/results/*_ai_best_model_summary.md
+phaseC/results/*_ai_dataset_schema.md
+
+# Phase C6 figures and dashboard JSON (keep READMEs)
+phaseC/figures/*.pdf
+phaseC/figures/*.png
+!phaseC/figures/README.md
+phaseC/results/dashboard_exports/*.json
+!phaseC/results/dashboard_exports/README.md
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Phase C frontend
+phaseC/frontend/node_modules/
+phaseC/frontend/.next/
+phaseC/frontend/out/
+phaseC/frontend/.env.local
+phaseC/frontend/npm-debug.log*
+phaseC/frontend/yarn-debug.log*
+phaseC/frontend/yarn-error.log*
+phaseC/frontend/*.tsbuildinfo
+phaseC/frontend/**/*.tsbuildinfo
+
+# Secrets
+.env
+.env.local
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
